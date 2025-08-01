@@ -1,1 +1,39 @@
 /* You can add global styles to this file, and also import other style files */
+html {
+  scroll-padding-top: 80px;
+}
+:root {
+  --main-color: #1abc9c;
+  --darkgrey-color: #2c3e50;
+  --black-color: #1a252f;
+}
+
+ul {
+  list-style: none;
+}
+
+section {
+  padding-bottom: 50px;
+  padding-top: 145px;
+}
+
+.line {
+  background-color: white;
+  width: 80px;
+  height: 3px;
+}
+
+.dark_color {
+  color: var(--darkgrey-color);
+}
+
+.bg-darker {
+  background-color: var(--black-color);
+}
+.bg-darkgrey {
+  background-color: var(--darkgrey-color);
+}
+
+.bg-main {
+  background-color: var(--main-color);
+}

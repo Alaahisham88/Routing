@@ -1,0 +1,15 @@
+footer {
+  padding-block: 90px;
+}
+
+.icons li {
+  border: 1px solid white;
+  border-radius: 50%;
+  padding: 6px 8px;
+  transition: 0.5s;
+}
+
+.icons li:hover {
+  background-color: white;
+  color: var(--darkgrey-color);
+}
